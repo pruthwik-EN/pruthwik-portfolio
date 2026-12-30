@@ -615,7 +615,7 @@ function App() {
             <Mail size={17} />
           </a>
         </div>
-        <span className="copyright">© 2026 / 27</span>
+        <span className="copyright">© 2026 / 27 · BUILT BY PRUTHWIK</span>
       </footer>
     </>
   );
